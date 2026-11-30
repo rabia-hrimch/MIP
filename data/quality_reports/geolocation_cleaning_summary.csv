@@ -1,0 +1,2 @@
+total_rows,unique_zip_prefixes,unique_coordinate_pairs,exact_duplicate_rows_after_first,rows_in_exact_duplicate_groups,duplicate_zip_coordinate_rows_after_first,rows_with_multiple_state_zip,multiple_state_zip_prefix_count,outside_brazil_bbox_rows,missing_values,rows_removed,missing_values_imputed
+1000163,19015,718463,261831,390005,280009,865,8,29,0,0,0

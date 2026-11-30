@@ -1,0 +1,2 @@
+total_rows,total_columns,unique_mql_ids,duplicate_mql_ids,missing_origin,missing_landing_page,invalid_first_contact_dates,minimum_contact_date,maximum_contact_date,rows_removed,missing_values_imputed
+8000,6,8000,0,60,0,0,2017-06-14,2018-05-31,0,0

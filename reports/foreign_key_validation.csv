@@ -1,0 +1,9 @@
+child_table,child_column,parent_table,parent_column,total_rows,null_foreign_keys,non_null_keys,unmatched_keys,referential_integrity
+olist_orders_dataset,customer_id,olist_customers_dataset,customer_id,99441,0,99441,0,PASS
+olist_order_items_dataset,order_id,olist_orders_dataset,order_id,112650,0,112650,0,PASS
+olist_order_items_dataset,product_id,olist_products_dataset,product_id,112650,0,112650,0,PASS
+olist_order_items_dataset,seller_id,olist_sellers_dataset,seller_id,112650,0,112650,0,PASS
+olist_order_payments_dataset,order_id,olist_orders_dataset,order_id,103886,0,103886,0,PASS
+olist_order_reviews_dataset,order_id,olist_orders_dataset,order_id,99224,0,99224,0,PASS
+olist_products_dataset,product_category_name,product_category_name_translation,product_category_name,32951,610,32341,13,CHECK
+olist_closed_deals_dataset,mql_id,olist_marketing_qualified_leads_dataset,mql_id,842,0,842,0,PASS

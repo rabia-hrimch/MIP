@@ -1,0 +1,7 @@
+table_name,candidate_key,null_values,unique_values,duplicate_values,is_unique
+olist_orders_dataset,order_id,0,99441,0,True
+olist_customers_dataset,customer_id,0,99441,0,True
+olist_products_dataset,product_id,0,32951,0,True
+olist_sellers_dataset,seller_id,0,3095,0,True
+olist_marketing_qualified_leads_dataset,mql_id,0,8000,0,True
+product_category_name_translation,product_category_name,0,71,0,True

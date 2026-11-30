@@ -1,0 +1,10 @@
+metric,value
+total_orders,99441
+duplicate_order_ids,0
+carrier_before_purchase,166
+delivery_before_carrier,23
+delivered_missing_delivery_date,8
+late_deliveries_calendar_day,6535
+any_date_sequence_issue,189
+rows_removed,0
+missing_values_imputed,0

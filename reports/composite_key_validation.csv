@@ -1,0 +1,3 @@
+table_name,candidate_key,duplicate_combinations,is_unique
+olist_order_items_dataset,order_id + order_item_id,0,True
+olist_order_payments_dataset,order_id + payment_sequential,0,True

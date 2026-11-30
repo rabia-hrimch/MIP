@@ -1,0 +1,2 @@
+total_rows,duplicate_product_ids,missing_category,missing_catalog_data_rows,all_catalog_fields_missing,missing_physical_data_rows,zero_weight_products,untranslated_category_products,untranslated_category_count,rows_removed,missing_values_imputed
+32951,0,610,610,610,2,4,13,2,0,0

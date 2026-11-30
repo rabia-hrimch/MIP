@@ -1,0 +1,4 @@
+
+ALTER TABLE closed_deals
+RENAME COLUMN flag_missing_catalog_size
+TO flag_missing_declared_product_catalog_size;

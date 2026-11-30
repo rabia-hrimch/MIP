@@ -1,0 +1,8 @@
+order_status,Equal within tolerance,Payment greater,Payment lower
+approved,2,0,0
+canceled,459,2,0
+delivered,96094,292,91
+invoiced,311,1,0
+processing,301,0,0
+shipped,1103,2,1
+unavailable,6,0,0

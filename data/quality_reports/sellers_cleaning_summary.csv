@@ -1,0 +1,2 @@
+total_rows,total_columns,duplicate_seller_ids,unique_seller_ids,missing_values,unique_zip_prefixes,unique_cities,unique_states,rows_removed,missing_values_imputed
+3095,4,0,3095,0,2246,611,23,0,0

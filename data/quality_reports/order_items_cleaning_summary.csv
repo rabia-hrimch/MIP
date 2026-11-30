@@ -1,0 +1,10 @@
+metric,value
+total_rows,112650
+duplicate_composite_keys,0
+unmatched_order_ids,0
+unmatched_product_ids,0
+unmatched_seller_ids,0
+shipping_limit_over_90_days,8
+shipping_limit_over_365_days,4
+zero_freight_rows,383
+rows_removed,0

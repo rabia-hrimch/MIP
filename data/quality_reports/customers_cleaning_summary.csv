@@ -1,0 +1,2 @@
+total_rows,total_columns,duplicate_customer_ids,unique_customer_ids,duplicate_customer_unique_id_rows,unique_customer_unique_ids,missing_values,unique_zip_prefixes,unique_cities,unique_states,rows_removed,missing_values_imputed
+99441,5,0,99441,3345,96096,0,14994,4119,27,0,0

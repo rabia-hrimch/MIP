@@ -1,0 +1,2 @@
+total_rows,duplicate_composite_keys,unique_review_ids,unique_order_ids,missing_comment_titles,missing_comment_messages,invalid_creation_dates,invalid_answer_timestamps,answer_before_creation,rows_removed,missing_values_imputed
+99224,0,98410,98673,87656,58247,0,0,0,0,0

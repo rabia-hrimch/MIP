@@ -1,0 +1,2 @@
+total_rows,duplicate_composite_keys,unmatched_order_ids,zero_payment_values,zero_installments,not_defined_payment_types,rows_removed,missing_values_imputed
+103886,0,0,9,2,3,0,0

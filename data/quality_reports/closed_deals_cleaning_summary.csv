@@ -1,0 +1,2 @@
+total_rows,total_columns,unique_mql_ids,duplicate_mql_ids,missing_won_dates,missing_has_company,missing_has_gtin,missing_average_stock,missing_product_catalog_size,missing_lead_behaviour_profile,unmatched_seller_ids,zero_declared_monthly_revenue,rows_removed,missing_values_imputed
+842,24,842,0,0,779,778,776,773,177,462,797,0,0
